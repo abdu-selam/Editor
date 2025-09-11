@@ -3,3 +3,30 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+/* BASIC STYLES */
+#app {
+  height: 100vh;
+  width: 56.25vh;
+  background: #fdad00;
+  position: fixed;
+  left: 50vw;
+  transform: translateX(-50%);
+  overflow: hidden;
+}
+
+.play {
+  width: 5.625vh;
+  height: 5.625vh;
+  position: fixed;
+  left: 28.125vh;
+  top: 50vh;
+  transform: translate(-50%) rotate(-90deg);
+  background: #1e1e1e;
+  border-radius: 50%;
+  transition: 0.5s;
+  border: none;
+  color: #cc2424;
+  text-align: center;
+  font-size: 3.5vh;
+}

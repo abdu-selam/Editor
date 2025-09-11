@@ -32,10 +32,12 @@
     }
 
     .load-complete {
+      background: #1e1e1e;
       animation: none;
       border-radius: 0;
       width: 100vw;
       height: 100vh;
+      z-index: -8;
     }
 
     @keyframes load {
@@ -51,6 +53,10 @@
         background: #cc2424;
       }
     }
+
+    #app {
+      display: none;
+    }
   </style>
 
   <link rel="stylesheet" href="./main.css">
@@ -61,6 +67,10 @@
     <div class="loader-anim"></div>
   </div>
   <div id="app">
+    <button class="play">
+      ▼
+    </button>
+    <audio class="main-audio" src="./audio/main.wav"></audio>
 
   </div>
 

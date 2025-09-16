@@ -1,3 +1,5 @@
+import {init} from './animation.js';
+
 document.addEventListener('readystatechange', () => {
   if (document.readyState === 'complete') {
     const loadingElem = document.querySelector('.loader-anim');
@@ -8,6 +10,8 @@ document.addEventListener('readystatechange', () => {
     document.querySelector('.play').addEventListener('click',(e)=>{
       e.target.style.visibility = 'hidden';
       document.querySelector('.main-audio').play();
+      
+      init();
     })
   }
 })
